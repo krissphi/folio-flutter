@@ -1,0 +1,108 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Flutter / Dart
+# See: https://github.com/flutter/flutter/wiki/Flutter-build-system
+.dart_tool/
+/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+/.pub-cache/
+/.pub/
+
+# Build outputs
+/build/
+/**/build/
+
+# Generated plugin registrant files
+**/GeneratedPluginRegistrant.java
+**/GeneratedPluginRegistrant.h
+**/GeneratedPluginRegistrant.m
+**/generated_plugin_registrant.*
+
+# iOS
+/ios/Flutter/.last_build_id
+Pods/
+Podfile.lock
+Runner.xcworkspace/
+DerivedData/
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+*.xcshareddata
+
+# Android
+/.gradle
+/.idea
+local.properties
+**/android/local.properties
+**/.gradle
+**/gradle-wrapper.properties
+**/gradle-wrapper.jar
+**/gradle/wrapper/
+**/app/*.keystore
+**/app/*.jks
+
+# Visual Studio Code
+/.vscode/
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+.DocumentRevisions-V100
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Native build artifacts
+*.so
+*.dylib
+*.dll
+
+# Coverage and reports
+coverage/
+coverage.lcov
+
+# Obfuscation and symbolication
+app.*.symbols
+app.*.map.json
+
+# IDE and editor specific
+*.swp
+*.swo
+*~
+*.bak
+.history/
+
+# Misc
+migrate_working_dir/
+
+# Keep iOS LaunchImage README (auto-generated asset)
+!ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
